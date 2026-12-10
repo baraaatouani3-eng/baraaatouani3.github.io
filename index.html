@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Runner Journey — races, running stories and personal progress.">
+  <meta name="theme-color" content="#080a08">
+  <title>RUNNER JOURNEY — More than running</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Runner Journey home">
+      <span class="brand-mark">↗</span><span>RUNNER<br><b>JOURNEY</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#home">HOME</a><a href="#races">MY RACES</a><a href="#vlogs">VLOGS</a>
+      <a href="#stats">STATS</a><a href="#about">ABOUT</a>
+    </nav>
+    <a class="header-cta" href="#contact">LET'S CONNECT ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ONE RUN AT A TIME · EST. 2026</p>
+        <h1>MORE THAN<br>RUNNING.<br><em>IT'S A JOURNEY.</em></h1>
+        <p class="hero-copy">Every race has a story. Every kilometre has a purpose.<br>Welcome to my running journey.</p>
+        <div class="hero-actions">
+          <a class="button button-green" href="#races">EXPLORE MY JOURNEY <span>→</span></a>
+          <a class="button button-ghost" href="#vlogs">▶ &nbsp; WATCH VLOGS</a>
+        </div>
+      </div>
+      <div class="hero-note"><span class="scroll-dot"></span> SCROLL TO EXPLORE</div>
+      <div class="hero-tag">RUN · SHARE · INSPIRE</div>
+    </section>
+
+    <section class="stats-strip" id="stats" aria-label="Running statistics">
+      <article><span class="stat-icon">⌁</span><strong data-stat="distance">YOUR KM</strong><small>TOTAL DISTANCE</small></article>
+      <article><span class="stat-icon">♜</span><strong data-stat="races">00</strong><small>RACES COMPLETED</small></article>
+      <article><span class="stat-icon">★</span><strong data-stat="best10k">--:--</strong><small>PERSONAL BEST 10K</small></article>
+      <article><span class="stat-icon">◷</span><strong data-stat="pace">--:-- /km</strong><small>BEST AVERAGE PACE</small></article>
+    </section>
+
+    <section class="section" id="vlogs">
+      <div class="section-heading"><div><span class="green-line"></span><h2>LATEST <em>STORIES</em></h2></div><a href="#contact">MORE VIDEOS ↗</a></div>
+      <div class="cards vlog-grid" id="vlog-list">
+        <article class="media-card"><div class="media-placeholder race-photo"><span class="play">▶</span><small>ADD YOUR VIDEO</small></div><h3>Race Day Experience</h3><p>Behind the scenes · Your latest vlog</p></article>
+        <article class="media-card"><div class="media-placeholder forest-photo"><span class="play">▶</span><small>ADD YOUR VIDEO</small></div><h3>Trail Running Adventure</h3><p>On the trail · Training moments</p></article>
+        <article class="media-card"><div class="media-placeholder road-photo"><span class="play">▶</span><small>ADD YOUR VIDEO</small></div><h3>My Training Week</h3><p>Progress · Discipline · Consistency</p></article>
+      </div>
+    </section>
+
+    <section class="section races-section" id="races">
+      <div class="section-heading"><div><span class="green-line"></span><h2>RACE <em>JOURNEY</em></h2></div><span class="section-kicker">EVERY FINISH LINE IS A NEW START</span></div>
+      <div class="race-list" id="race-list">
+        <article class="race-row"><div class="race-number">01</div><div><h3>Your next race</h3><p>City, country · Month Year</p></div><strong>10 KM</strong><span class="race-time">ADD YOUR TIME</span></article>
+        <article class="race-row"><div class="race-number">02</div><div><h3>A race to remember</h3><p>City, country · Month Year</p></div><strong>21 KM</strong><span class="race-time">ADD YOUR TIME</span></article>
+        <article class="race-row"><div class="race-number">03</div><div><h3>First big challenge</h3><p>City, country · Month Year</p></div><strong>5 KM</strong><span class="race-time">ADD YOUR TIME</span></article>
+      </div>
+    </section>
+
+    <section class="quote-banner" id="about">
+      <div class="quote-image"></div>
+      <div class="quote-content"><p class="eyebrow">THE MINDSET</p><h2>KEEP RUNNING.<br><em>KEEP DREAMING.</em></h2><p>Not just chasing times. Collecting moments, meeting limits, and moving beyond them.</p></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">FOLLOW THE JOURNEY</p><h2>LET'S RUN <em>TOGETHER.</em></h2><p>Find me on social media and follow the next chapter.</p></div>
+      <div class="social-links">
+        <a href="#" data-social="instagram">INSTAGRAM ↗</a>
+        <a href="#" data-social="youtube">YOUTUBE ↗</a>
+        <a href="#" data-social="strava">STRAVA ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">↗</span><span>RUNNER<br><b>JOURNEY</b></span></a><span>RUN · SHARE · INSPIRE</span><span>© <span id="year"></span> RUNNER JOURNEY</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
